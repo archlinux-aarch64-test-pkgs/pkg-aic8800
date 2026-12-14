@@ -1,0 +1,6 @@
+/src
+/pkg
+/aic8800
+*.zst
+*.gz
+*.pkg.tar.*

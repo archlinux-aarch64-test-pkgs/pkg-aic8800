@@ -1,0 +1,22 @@
+pkgbase = aic8800
+	pkgdesc = Aicsemi AIC8800 Wi-Fi and Bluetooth
+	pkgver = 5.0+git20260123.5f7be68d_12
+	pkgrel = 1
+	url = https://github.com/radxa-pkg/aic8800
+	arch = any
+	license = GPL-2.0-only
+	makedepends = git
+	options = !strip
+	options = !debug
+	source = aic8800::git+https://github.com/radxa-pkg/aic8800.git#tag=5.0+git20260123.5f7be68d-12
+	sha256sums = SKIP
+
+pkgname = aic8800-firmware
+	pkgdesc = Firmware for Aicsemi AIC8800 Wi-Fi and Bluetooth chips
+
+pkgname = aic8800-usb-dkms
+	pkgdesc = DKMS sources for the Aicsemi AIC8800 USB Wi-Fi and Bluetooth driver
+	depends = dkms
+	depends = aic8800-firmware=5.0+git20260123.5f7be68d_12-1
+	conflicts = aic8800-sdio-dkms
+	conflicts = aic8800-pcie-dkms
